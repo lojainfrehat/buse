@@ -1,0 +1,6 @@
+{
+  "name": "Buse AI",
+  "description": "منصة وكيل ذكاء اصطناعي مستقل لإدارة المهام والأعمال واستوديو الوسائط والذاكرة الآمنة باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
