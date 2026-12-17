@@ -2619,6 +2619,7 @@ async function startServer() {
       }
     });
   }
+}
 
 if (!process.env.VERCEL) {
   const PORT = Number(process.env.PORT) || 3000;
@@ -2629,7 +2630,6 @@ if (!process.env.VERCEL) {
     console.error("Failed to start server:", err);
     process.exit(1);
   });
-}
 }
 
 export default app;
