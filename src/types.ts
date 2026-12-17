@@ -10,7 +10,8 @@ export type WorkspaceId =
   | "automations"
   | "business"
   | "feed"
-  | "security";
+  | "security"
+  | "expense-tracker";
 
 export interface MemoryItem {
   id: string;
