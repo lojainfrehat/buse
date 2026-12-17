@@ -34,6 +34,7 @@ async function callGroq(params: {
 }): Promise<string> {
   const store = requestContext.getStore();
   const apiKey =
+    process.env.GROQ_API_KEY?.trim() ||
     params.apiKey ||
     store?.apiKey ||
     process.env.GROQ_API_KEY ||
