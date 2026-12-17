@@ -2620,7 +2620,7 @@ async function startServer() {
     });
   }
 
- if (!process.env.VERCEL) {
+if (!process.env.VERCEL) {
   const PORT = Number(process.env.PORT) || 3000;
   app.listen(PORT, "0.0.0.0", () => {
     console.log(`Buse AI server running on http://0.0.0:${PORT}`);
