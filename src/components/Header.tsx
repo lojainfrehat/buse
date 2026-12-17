@@ -59,7 +59,7 @@ export function Header({
 
       {/* End: Minimal Controls Only (API Key Button, Language Toggle, Free/Pro Plan Badge, Privacy Policy) */}
       <div className="flex items-center gap-2 shrink-0">
-        <button
+        {false && (<button
           type="button"
           onClick={onOpenApiKey}
           className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#E5E5E5] bg-white hover:bg-zinc-100 text-xs font-medium text-[#09090B] transition-colors whitespace-nowrap"
@@ -67,6 +67,7 @@ export function Header({
           <KeyRound className="w-3.5 h-3.5 text-[#09090B]" strokeWidth={1.5} />
           <span>{t(lang, "مفتاح API", "API Key")}</span>
         </button>
+        )}
 
         <button
           type="button"
