@@ -2620,15 +2620,15 @@ async function startServer() {
     });
   }
 
+ if (!process.env.VERCEL) {
   const PORT = Number(process.env.PORT) || 3000;
   app.listen(PORT, "0.0.0.0", () => {
-    console.log(`Buse AI server running on http://0.0.0.0:${PORT}`);
+    console.log(`Buse AI server running on http://0.0.0:${PORT}`);
+  });
+  startServer().catch((err) => {
+    console.error("Failed to start server:", err);
+    process.exit(1);
   });
 }
 
-startServer().catch((err) => {
-  console.error("Failed to start server:", err);
-  process.exit(1);
-});
 export default app;
-
