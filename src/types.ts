@@ -2,6 +2,7 @@ export type AppLang = "ar" | "en";
 
 export type WorkspaceId =
   | "agent"
+  | "smart-tools"
   | "media"
   | "closet"
   | "podcast"

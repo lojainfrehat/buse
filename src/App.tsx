@@ -14,6 +14,7 @@ import { MediaDocsWorkspace } from "./components/workspaces/MediaDocsWorkspace";
 import { NutritionWorkspace } from "./components/workspaces/NutritionWorkspace";
 import { PodcastStudioWorkspace } from "./components/workspaces/PodcastStudioWorkspace";
 import { SecurityMemoryWorkspace } from "./components/workspaces/SecurityMemoryWorkspace";
+import { SmartToolsWorkspace } from "./components/workspaces/SmartToolsWorkspace";
 import { VirtualClosetWorkspace } from "./components/workspaces/VirtualClosetWorkspace";
 import type {
   AppLang,
@@ -514,6 +515,8 @@ export default function App() {
               modeRequestNonce={modeRequestNonce}
             />
           )}
+
+          {activeWorkspace === "smart-tools" && <SmartToolsWorkspace lang={lang} />}
 
           {activeWorkspace === "media" && (
             <MediaDocsWorkspace
